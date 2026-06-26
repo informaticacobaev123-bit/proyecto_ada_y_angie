@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Boleta de Calificaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="carpeta">
+
+    <div class="pestana">BOLETA ESCOLAR</div>
+
+    <header>
+      <h1>📑 Mi Boleta de Calificaciones</h1>
+      <p>Captura tus materias y revisa tu desempeño</p>
+    </header>
+
+    <!-- FORMULARIO -->
+    <section class="hoja formulario">
+      <div class="sello">NUEVA MATERIA</div>
+
+      <div class="campo">
+        <label>Nombre de la materia</label>
+        <input type="text" id="input-materia" placeholder="ej: Matemáticas">
+      </div>
+
+      <div class="criterios" id="criterios"></div>
+
+      <div class="criterios-vacio" id="criterios-vacio">
+        Agrega los criterios con los que se evalúa esta materia.
+      </div>
+
+      <div class="resumen-pct">
+        <div class="resumen-pct-barra">
+          <div class="resumen-pct-relleno" id="barra-relleno"></div>
+        </div>
+        <span id="barra-texto">0 / 100%</span>
+      </div>
+
+      <button class="btn-secundario" onclick="agregarCriterio()">+ Agregar criterio</button>
+
+      <button class="btn-principal" id="btn-guardar-materia" onclick="agregarMateria()" disabled>
+        Completa la materia para guardar
+      </button>
+    </section>
+
+    <!-- CONTROLES JSON -->
+    <div class="controles-archivo">
+      <button onclick="exportarJSON()">Guardar boleta (.json)</button>
+      <label>
+        Abrir boleta (.json)
+        <input type="file" id="input-json" accept=".json" onchange="importarJSON(event)" style="display:none">
+      </label>
+      <button class="btn-borrar" onclick="limpiarDatos()">Borrar todo</button>
+    </div>
+
+    <!-- BOLETA / TABLA -->
+    <section class="hoja">
+      <div class="boleta-header">
+        <h2>Calificaciones registradas</h2>
+        <div class="promedio-final">
+          <span id="prom-numero">—</span>
+          <small>Promedio final</small>
+        </div>
+      </div>
+
+      <div id="lista-materias">
+        <div class="materia-vacia" id="materia-vacia">No has registrado ninguna materia todavía.</div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

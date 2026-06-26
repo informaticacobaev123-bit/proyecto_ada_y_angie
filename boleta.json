@@ -1,0 +1,34 @@
+{
+  "idContador": 4,
+  "materias": [
+    {
+      "id": 1,
+      "nombre": "Matemáticas",
+      "criterios": [
+        { "nombre": "Tareas", "porcentaje": 30, "nota": 9.0 },
+        { "nombre": "Examen parcial", "porcentaje": 40, "nota": 7.5 },
+        { "nombre": "Proyecto final", "porcentaje": 30, "nota": 8.0 }
+      ],
+      "promedio": 8.15
+    },
+    {
+      "id": 2,
+      "nombre": "Historia",
+      "criterios": [
+        { "nombre": "Participación", "porcentaje": 20, "nota": 10.0 },
+        { "nombre": "Examen", "porcentaje": 50, "nota": 5.5 },
+        { "nombre": "Ensayo", "porcentaje": 30, "nota": 6.0 }
+      ],
+      "promedio": 6.5
+    },
+    {
+      "id": 3,
+      "nombre": "Química",
+      "criterios": [
+        { "nombre": "Prácticas", "porcentaje": 40, "nota": 4.0 },
+        { "nombre": "Examen", "porcentaje": 60, "nota": 4.5 }
+      ],
+      "promedio": 4.3
+    }
+  ]
+}
